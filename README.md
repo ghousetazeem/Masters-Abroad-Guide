@@ -37,6 +37,12 @@
   <h3>
 
   - [Abroadly](https://abroadlyai.com/)
+</h3>
+<h4>
+A free, no-signup checker that shows what a fully funded scholarship actually covers — tuition, stipend, airfare, insurance, and the costs often left out — so you can compare offers before applying.
+</h4>
+<h3>
+- [Fully Funded Checker](https://insurab.com/fully-funded-checker/)
   </h3>
 </h1>
 
